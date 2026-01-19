@@ -48,7 +48,7 @@ Android 端蓝牙文件传输应用，用于与 OpenHarmony 6.0 设备之间通�
 
 ## 相关项目
 
-- [OpenHarmony 6.0 蓝牙文件传输应用](https://github.com/lmxxf/Openharmony-6.0-Bluetooth-File-Transfer-App) - OpenHarmony 端配套应用
+- [OpenHarmony 6.0 蓝牙文件传输应用](https://github.com/lmxxf/openharmony-6.0-bluetooth-app) - OpenHarmony 端配套应用
 
 ## License
 
